@@ -33,8 +33,11 @@ How much current does the battery supply when the vehicle accelerates? How much 
 These questions gradually turned a basic driving range calculator into an interactive electric vehicle simulator.
 
 The application now allows users to select different vehicles, modify their electrical and mechanical characteristics, simulate driving conditions and observe how energy flows between the battery, motor and wheels.
-
----
+<p align="center">
+  <a href="https://ev-driving-energy-simulator.streamlit.app/">
+    <img src="https://img.shields.io/badge/%E2%9C%93_Launch_Simulator-00C853?style=for-the-badge" alt="Launch Simulator">
+  </a>
+</p>
 
 ## Development process
 
